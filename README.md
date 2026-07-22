@@ -19,7 +19,6 @@ It is still a work in progress, but the main collaboration loop is already there
 - View compiler messages, program output, and runtime errors in the editor.
 - Copy the room ID to share it quickly.
 - Leave a room and start or join another one.
-- Use the baby-pink and black theme across the editor interface.
 
 ## Tech Stack
 
