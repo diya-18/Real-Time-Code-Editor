@@ -18,10 +18,7 @@ const rooms = new Map();
 const __dirname = path.resolve();
 const port = process.env.PORT || 3000;
 
-const FRONTEND_DIST_PATH = path.join(
-  __dirname,
-  "../frontend/code editor/dist"
-);
+const FRONTEND_DIST_PATH = path.join(__dirname, "frontend", "code editor", "dist");
 
 const JUDGE0_BASE_URL = process.env.JUDGE0_BASE_URL || "https://ce.judge0.com";
 const JUDGE0_AUTH_TOKEN = process.env.JUDGE0_AUTH_TOKEN || "";
