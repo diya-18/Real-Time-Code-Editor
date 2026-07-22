@@ -5,7 +5,8 @@ import { Editor } from "@monaco-editor/react";
 import { v4 as uuidv4 } from "uuid";
 
 const SERVER_URL =
-  import.meta.env.VITE_SERVER_URL=https://real-time-code-editor-wal9.onrender.com/
+  import.meta.env.VITE_SERVER_URL ||
+  "https://real-time-code-editor-wal9.onrender.com/";
 
 const socket = io(SERVER_URL, {
   transports: ["websocket"],
