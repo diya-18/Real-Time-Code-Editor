@@ -1,6 +1,6 @@
 # Collaborative Code Editor
 
-This is a small real-time code editor for working on code with other people in the same room. Create a room, share the room ID, and everyone can edit the same file together. You can also choose a language, provide input, and run the code through Judge0 without leaving the editor.
+This is a small real-time code editor for working on code with other people in the same room. Create a room, share the room ID and everyone can edit the same file together. You can also choose a language, provide input and run the code through Judge0 without leaving the editor.
 
 It is still a work in progress, but the main collaboration loop is already there: join a room, write code, see other users typing, and run it.
 
